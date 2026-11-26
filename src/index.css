@@ -1,0 +1,32 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --white: #f5f5f2;
+  --black: #060606;
+  --grey: #929292;
+  --line: rgba(245,245,242,.25);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: auto; background: var(--black); }
+
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--white);
+  font-family: 'VT323', monospace;
+  font-size: 20px;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+
+::selection {
+  background: var(--white);
+  color: var(--black);
+}
