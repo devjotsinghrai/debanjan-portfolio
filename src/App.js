@@ -10,16 +10,46 @@ const initialContent = {
     { title: "ML INTERNSHIP // LAUNCHED GLOBAL", text: "Machine Learning Intern at LaunchED Global, June 2025 – July 2025.", meta: "INTERNSHIP / JUNE–JULY 2025" },
     { title: "EXPECTED CTC PREDICTION", text: "A machine learning project focused on predicting expected CTC from available input features.", meta: "PROJECT / MACHINE LEARNING" },
     { title: "DATA QUEST // 03", text: "Add your next experience, internship, or role here.", meta: "EXPERIENCE / EDIT ME" },
-    { title: "BUILDER MODE // 04", text: "Add a verified achievement or milestone here when you are ready.", meta: "ACHIEVEMENT / EDIT ME" },
+    { title: "BUILDER MODE // 04", text: "Built and deployed an interactive AI-assisted portfolio on Embarko, turning a creative concept into a live application..", meta: "ACHIEVEMENT / EDIT ME" },
   ],
 };
 
+
 const projects = [
-  { id: "01", title: "IBM HR ANALYTICS", tag: "IN DEVELOPMENT", desc: "Project planned for exploration of HR and employee data. Details will be added after completion.", tools: "Python · Pandas · Power BI", outcome: "COMING SOON — verified methods and findings will be added when this project is complete." },
-  { id: "02", title: "CUSTOMER CHURN PREDICTION", tag: "COMING SOON", desc: "Project planned around customer churn and machine learning. Details will be added after completion.", tools: "Python · Machine Learning · SQL", outcome: "COMING SOON — verified methods and findings will be added when this project is complete." },
-  { id: "03", title: "HOUSE PRICE PREDICTION", tag: "IN DEVELOPMENT", desc: "Project planned around house-price modelling. Details will be added after completion.", tools: "Python · NumPy · Regression", outcome: "COMING SOON — verified methods and findings will be added when this project is complete." },
-  { id: "04", title: "MOVIE RECOMMENDATION SYSTEM", tag: "COMING SOON", desc: "Project planned around movie recommendations. Details will be added after completion.", tools: "Python · Pandas · Recommenders", outcome: "COMING SOON — verified methods and findings will be added when this project is complete." },
+  {
+    id: "01",
+    title: "IBM HR ANALYTICS",
+    tag: "COMPLETED",
+    desc: "Analyzed employee data to explore workforce patterns, attrition and factors associated with employee turnover.",
+    tools: "Python · Pandas · Power BI",
+    outcome: "Exploratory analysis of 1,470 employee records across 35 columns."
+  },
+  {
+    id: "02",
+    title: "CUSTOMER CHURN PREDICTION",
+    tag: "COMPLETED",
+    desc: "Built machine learning models to identify customers at risk of leaving a service and evaluated their predictive performance.",
+    tools: "Python · Machine Learning · SQL",
+    outcome: "Random Forest and SVM models achieved an ROC-AUC of approximately 0.83."
+  },
+  {
+    id: "03",
+    title: "HOUSE PRICE PREDICTION",
+    tag: "COMPLETED",
+    desc: "Developed a regression model to estimate house prices using property-related features and location information.",
+    tools: "Python · NumPy · Scikit-learn",
+    outcome: "Tuned Random Forest model achieved an R² score of approximately 0.671."
+  },
+  {
+    id: "04",
+    title: "MOVIE RECOMMENDATION SYSTEM",
+    tag: "COMPLETED",
+    desc: "Built a content-based movie recommendation system using similarity between movie features.",
+    tools: "Python · Pandas · Scikit-learn",
+    outcome: "Used cosine similarity to generate recommendations from a dataset of 4,809 movies."
+  },
 ];
+
 
 const skills = ["PYTHON", "SQL", "EXCEL", "PANDAS", "NUMPY", "POWER BI", "TABLEAU", "MACHINE LEARNING"];
 const skillLabels = { PYTHON: "PROGRAMMING", SQL: "DATABASES", EXCEL: "SPREADSHEETS", PANDAS: "DATA WRANGLING", NUMPY: "NUMERICAL TOOLS", "POWER BI": "BI / DASHBOARDS", TABLEAU: "BI / DASHBOARDS", "MACHINE LEARNING": "PREDICTIVE ANALYTICS" };
